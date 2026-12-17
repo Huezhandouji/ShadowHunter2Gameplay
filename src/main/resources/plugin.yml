@@ -1,0 +1,11 @@
+name: ShadowHunter2Gameplay
+version: '${version}'
+
+main: com.moth.shadowHunter2Gameplay.ShadowHunter2GameplayPlugin
+api-version: '1.21.11'
+load: POSTWORLD
+
+depend:
+  - ZeoliteLib
+  - LaktoneLib
+  - HydroArenaAPI

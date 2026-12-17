@@ -1,0 +1,33 @@
+lobby:
+  # 大厅活动边界:世界名 + 区域表示
+  bound`:
+    world: world
+    type: "cube"
+    form: "corners"
+    corner1:
+      x: 0
+      y: 64
+      z: 0
+    corner2:
+      x: 100
+      y: 128
+      z: 100
+
+  # 大厅出生点
+  spawnpoint:
+    world: world
+    x: 0.5
+    y: 64.0
+    z: 0.5
+
+  countdown: 600
+  # 是否启用玩家准备
+  enable_ready: false
+  # 地图投票设置
+  map_mode_vote:
+    # 是否开启地图投票(false: 每次大厅启动时随机抽一张图)
+    enabled: true
+    # 大厅启动时从全部地图玩法中抽取几张作为投票候选
+    map_mode_combination_amount: 3
+  min-players: 2
+  max-players: 20
