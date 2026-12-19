@@ -1,7 +1,7 @@
 lobby:
+  world: world
   # 大厅活动边界:世界名 + 区域表示
-  bound`:
-    world: world
+  bound:
     type: "cube"
     form: "corners"
     corner1:
@@ -14,8 +14,7 @@ lobby:
       z: 100
 
   # 大厅出生点
-  spawnpoint:
-    world: world
+  spawn:
     x: 0.5
     y: 64.0
     z: 0.5
@@ -29,5 +28,9 @@ lobby:
     enabled: true
     # 大厅启动时从全部地图玩法中抽取几张作为投票候选
     map_mode_combination_amount: 3
-  min-players: 2
-  max-players: 20
+  min_players: 2
+  max_players: 20
+
+# 模板世界的根目录：组合文件里的 world 相对于它
+# 相对路径相对于插件数据目录，也可以写绝对路径
+maps_dir: worlds

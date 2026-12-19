@@ -1,6 +1,6 @@
-# 是否启用该组合
-enable: true
-# world目录下的地图
+# 是否启用该组合。示例地图的模板世界默认不存在，所以默认不启用
+enabled: false
+# 模板世界的目录，位于 config.yml 的 maps_dir 下
 world: "example_world"
 display_name: "首领模式-示例地图"
 description: "首领战-示例地图。击杀敌人的首领到指定次数来取得胜利"
@@ -10,13 +10,25 @@ specific_config:
     red_spawn_region: #红队出生点
       type: "cube"
       form: "corners"
-      corner1: [10, 10, 10]
-      corner2: [15, 10, 15]
+      corner1:
+        x: 10
+        y: 10
+        z: 10
+      corner2:
+        x: 15
+        y: 10
+        z: 15
     blue_spawn_region: #蓝队出生点
       type: "cube"
       form: "origin_and_size"
-      origin: [20, 10, 20]
-      size: [5, 5, 5]
+      origin:
+        x: 20
+        y: 10
+        z: 20
+      size:
+        x: 5
+        y: 5
+        z: 5
 
 
   boss_life_number: 5 #被选中当首领的那个玩家被杀几次所在队伍输掉...
@@ -40,5 +52,8 @@ specific_config:
   play_region: #限定的游玩区域
     region:
       type: "sphere"
-      centre: [0, 0, 0]
+      center:
+        x: 0
+        y: 0
+        z: 0
       radius: 100
